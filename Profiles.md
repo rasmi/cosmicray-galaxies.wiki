@@ -1,14 +1,14 @@
 ## NoCR
-|    Type   |    Gas    |Dark Matter|   Stars  |
-|:---------:|:---------:|:---------:|:--------:|
-| Halo 1 | [![](../blob/master/plots/profiles/NoCR/RD0009_2_gas_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_2_gas_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/NoCR/RD0009_2_dark_matter_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_2_dark_matter_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/NoCR/RD0009_2_stars_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_2_stars_offaxis_profile.png?raw=1) |
-| Halo 2 | [![](../blob/master/plots/profiles/NoCR/RD0009_3_gas_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_3_gas_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/NoCR/RD0009_3_dark_matter_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_3_dark_matter_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/NoCR/RD0009_3_stars_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_3_stars_offaxis_profile.png?raw=1) |
-| Halo 3 | [![](../blob/master/plots/profiles/NoCR/RD0009_4_gas_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_4_gas_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/NoCR/RD0009_4_dark_matter_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_4_dark_matter_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/NoCR/RD0009_4_stars_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_4_stars_offaxis_profile.png?raw=1) | | |
+|    Halo   |  Profile  |
+|:---------:|:---------:|
+| Halo 1 | [![](../blob/master/plots/profiles/NoCR/RD0009_2_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_2_profile.png?raw=1) |
+| Halo 2 | [![](../blob/master/plots/profiles/NoCR/RD0009_3_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_3_profile.png?raw=1) |
+| Halo 3 | [![](../blob/master/plots/profiles/NoCR/RD0009_4_profile.png?raw=1)](../blob/master/plots/profiles/NoCR/RD0009_4_profile.png?raw=1) |
 
 ## 3e28-CR
-|    Type   |    Gas    |Dark Matter|   Stars  |
-|:---------:|:---------:|:---------:|:--------:|
-| Halo 1 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_2_gas_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_2_gas_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_2_dark_matter_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_2_dark_matter_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_2_stars_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_2_stars_offaxis_profile.png?raw=1) |
-| Halo 2 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_3_gas_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_3_gas_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_3_dark_matter_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_3_dark_matter_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_3_stars_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_3_stars_offaxis_profile.png?raw=1) |
-| Halo 3 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_4_gas_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_4_gas_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_4_dark_matter_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_4_dark_matter_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_4_stars_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_4_stars_offaxis_profile.png?raw=1) |
-| Halo 4 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_5_gas_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_5_gas_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_5_dark_matter_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_5_dark_matter_offaxis_profile.png?raw=1) | [![](../blob/master/plots/profiles/3e28-CR/RD0009_5_stars_offaxis_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_5_stars_offaxis_profile.png?raw=1) | | |
+|    Halo   |  Profile  |
+|:---------:|:---------:|
+| Halo 1 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_2_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_2_profile.png?raw=1) |
+| Halo 2 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_3_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_3_profile.png?raw=1) |
+| Halo 3 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_4_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_4_profile.png?raw=1) |
+| Halo 4 | [![](../blob/master/plots/profiles/3e28-CR/RD0009_5_profile.png?raw=1)](../blob/master/plots/profiles/3e28-CR/RD0009_5_profile.png?raw=1) |
