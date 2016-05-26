@@ -6,8 +6,6 @@
 | Halo 3 | [![](../blob/master/plots/projection/NoCR/RD0009_4_gas_offaxis_projection.png?raw=1)](../blob/master/plots/projection/NoCR/RD0009_4_gas_offaxis_projection.png?raw=1) | [![](../blob/master/plots/projection/NoCR/RD0009_4_dark_matter_offaxis_projection.png?raw=1)](../blob/master/plots/projection/NoCR/RD0009_4_dark_matter_offaxis_projection.png?raw=1) | [![](../blob/master/plots/projection/NoCR/RD0009_4_stars_offaxis_projection.png?raw=1)](../blob/master/plots/projection/NoCR/RD0009_4_stars_offaxis_projection.png?raw=1) | | |
 
 ## 3e28-CR
-
-# Projection Plots
 |    Type   |    Gas    |Dark Matter|   Stars  |
 |:---------:|:---------:|:---------:|:--------:|
 | Halo 1 | [![](../blob/master/plots/projection/3e28-CR/RD0009_2_gas_offaxis_projection.png?raw=1)](../blob/master/plots/projection/3e28-CR/RD0009_2_gas_offaxis_projection.png?raw=1) | [![](../blob/master/plots/projection/3e28-CR/RD0009_2_dark_matter_offaxis_projection.png?raw=1)](../blob/master/plots/projection/3e28-CR/RD0009_2_dark_matter_offaxis_projection.png?raw=1) | [![](../blob/master/plots/projection/3e28-CR/RD0009_2_stars_offaxis_projection.png?raw=1)](../blob/master/plots/projection/3e28-CR/RD0009_2_stars_offaxis_projection.png?raw=1) |
